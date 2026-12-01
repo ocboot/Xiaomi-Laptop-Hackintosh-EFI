@@ -1,0 +1,98 @@
+{
+  "repo": "Xiaomi-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Xiaomi Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Xiaomi Laptop (11 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "xiaomi"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Xiaomi/Air 12.5 2017 (TM1607)",
+      "slug": "xiaomi-air-125-2017-tm1607-efi",
+      "title_en": "Xiaomi Air 12.5 2017 TM1607",
+      "folder": "Xiaomi-Air-12.5-2017-TM1607",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/Air 13.3 （TM1613）",
+      "slug": "xiaomi-air-133-tm1613-efi",
+      "title_en": "Xiaomi Air 13.3 (TM1613)",
+      "folder": "Xiaomi-Air-13.3-TM1613",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/Air 13.3 TM1703 TM1604",
+      "slug": "xiaomi-air-133-tm1703-tm1604-efi",
+      "title_en": "Xiaomi Air 13.3 TM1703 TM1604",
+      "folder": "Xiaomi-Air-13.3-TM1703-TM1604",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/Mi Gaming Laptop 1 (TM1705)",
+      "slug": "xiaomi-mi-gaming-laptop-1-tm1705-efi",
+      "title_en": "Xiaomi Mi Gaming Laptop 1 TM1705",
+      "folder": "Xiaomi-Mi-Gaming-Laptop-1-TM1705",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/Mi Gaming Laptop 2 (TM1801)",
+      "slug": "xiaomi-mi-gaming-laptop-2-tm1801-efi",
+      "title_en": "Xiaomi Mi Gaming Laptop 2 TM1801",
+      "folder": "Xiaomi-Mi-Gaming-Laptop-2-TM1801",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/Pro 15 2020 (TM1905)",
+      "slug": "xiaomi-pro-15-2020-tm1905-efi",
+      "title_en": "Xiaomi Pro 15 2020 TM1905",
+      "folder": "Xiaomi-Pro-15-2020-TM1905",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/RedmiBook 13 （TM1921） 14 (TM1901)",
+      "slug": "xiaomi-redmibook-13-tm1921-14-tm1901-efi",
+      "title_en": "Xiaomi RedmiBook 13 (TM1921) / 14 (TM1901)",
+      "folder": "Xiaomi-RedmiBook-13-TM1921-14-TM1901",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/RedmiBook 14（TM1814）",
+      "slug": "xiaomi-redmibook-14tm1814-efi",
+      "title_en": "Xiaomi RedmiBook 14 (TM1814)",
+      "folder": "Xiaomi-RedmiBook-14-TM1814",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/RedmiBook 14 II (TM2001) RedmiBook 16 (TM2003)",
+      "slug": "xiaomi-redmibook-14-ii-tm2001-redmibook-16-tm2003-efi",
+      "title_en": "Xiaomi RedmiBook 14 II TM2001 RedmiBook 16 TM2003",
+      "folder": "Xiaomi-RedmiBook-14-II-TM2001-RedmiBook-16-TM2003",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/RedmiBook Air 13 (TM1947)",
+      "slug": "xiaomi-redmibook-air-13-tm1947-efi",
+      "title_en": "Xiaomi RedmiBook Air 13 TM1947",
+      "folder": "Xiaomi-RedmiBook-Air-13-TM1947",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Xiaomi/Ruby 15.6 (TM1709)",
+      "slug": "xiaomi-ruby-156-tm1709-efi",
+      "title_en": "Xiaomi Ruby 15.6 TM1709",
+      "folder": "Xiaomi-Ruby-15.6-TM1709",
+      "version": "1.0.8"
+    }
+  ]
+}
