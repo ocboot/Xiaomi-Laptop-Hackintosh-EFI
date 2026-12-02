@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Xiaomi Laptop",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Xiaomi Laptop (11 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Xiaomi Laptop Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
